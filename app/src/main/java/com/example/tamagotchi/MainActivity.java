@@ -63,14 +63,6 @@ public class MainActivity extends AppCompatActivity {
                 transaction.addToBackStack(null);
                 transaction.commit();
 
-                /*if (fragmentManager.findFragmentById(R.id.fragment_container) == null) {
-                    FragmentTransaction transaction = fragmentManager.beginTransaction();
-                    transaction.replace(R.id.fragment_container, addFragment);
-                    transaction.addToBackStack(null);
-                    transaction.commit();
-
-
-                }*/
             }
         });
 
